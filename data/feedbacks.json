@@ -1,0 +1,117 @@
+[
+  {
+    "id": "1763567198822",
+    "title": "class today",
+    "description": "Give your feedback about how teachers taught you today\n",
+    "createdAt": "2025-11-19T15:46:38.822Z",
+    "responses": [
+      {
+        "id": "1763581580951",
+        "text": "science was the best, i had difficulties in the sst\n",
+        "studentId": "student-3",
+        "feedbackId": "1763567198822",
+        "seenByAdmin": true
+      },
+      {
+        "id": "1763582190095",
+        "text": "classes were good today , specially the mathematics.\n",
+        "studentId": "student-1",
+        "feedbackId": "1763567198822",
+        "seenByAdmin": true
+      },
+      {
+        "id": "1763582455030",
+        "text": "maths was good but i find difficulties in sst.",
+        "studentId": "student-2",
+        "feedbackId": "1763567198822",
+        "seenByAdmin": false
+      },
+      {
+        "id": "1763660787149",
+        "text": "It was good, specially physics.",
+        "studentId": "student-4",
+        "feedbackId": "1763567198822",
+        "seenByAdmin": true,
+        "submittedAt": "2025-11-20T17:46:27.149Z"
+      }
+    ]
+  },
+  {
+    "id": "1763581679302",
+    "title": "exam survey",
+    "description": "Give youf feedback about the exam papers and invigilators behaviour.",
+    "createdAt": "2025-11-19T19:47:59.302Z",
+    "responses": [
+      {
+        "id": "1763582229961",
+        "text": "exam paper were tough for me, invigilators were good.",
+        "studentId": "student-1",
+        "feedbackId": "1763581679302",
+        "seenByAdmin": true
+      },
+      {
+        "id": "1763582395113",
+        "text": "exams was good. invigilators were find in our class.",
+        "studentId": "student-2",
+        "feedbackId": "1763581679302",
+        "seenByAdmin": true
+      },
+      {
+        "id": "1763660754940",
+        "text": "all good",
+        "studentId": "student-4",
+        "feedbackId": "1763581679302",
+        "seenByAdmin": false,
+        "submittedAt": "2025-11-20T17:45:54.940Z"
+      }
+    ]
+  },
+  {
+    "id": "1763586338403",
+    "title": "Seminar feedback",
+    "description": "Give you feedback regarding the seminar happened today.\n",
+    "createdAt": "2025-11-19T21:05:38.403Z",
+    "responses": [
+      {
+        "id": "1763586635274",
+        "text": "seminar was helpful , i was waiting for this kind of seminar on backend development.",
+        "studentId": "student-1",
+        "feedbackId": "1763586338403",
+        "seenByAdmin": false,
+        "submittedAt": "2025-11-19T21:10:35.274Z"
+      },
+      {
+        "id": "1763660735950",
+        "text": "It was helpful.",
+        "studentId": "student-4",
+        "feedbackId": "1763586338403",
+        "seenByAdmin": false,
+        "submittedAt": "2025-11-20T17:45:35.950Z"
+      }
+    ]
+  },
+  {
+    "id": "1763615181811",
+    "title": "last class survey",
+    "description": "tell me the feedback of last class",
+    "createdAt": "2025-11-20T05:06:21.811Z",
+    "responses": [
+      {
+        "id": "1763615380518",
+        "text": "it was good",
+        "studentId": "student-1",
+        "feedbackId": "1763615181811",
+        "seenByAdmin": false,
+        "submittedAt": "2025-11-20T05:09:40.518Z"
+      },
+      {
+        "id": "1763660714921",
+        "text": "It was good.",
+        "studentId": "student-4",
+        "feedbackId": "1763615181811",
+        "seenByAdmin": false,
+        "submittedAt": "2025-11-20T17:45:14.921Z"
+      }
+    ]
+  }
+]

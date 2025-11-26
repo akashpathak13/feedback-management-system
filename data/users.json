@@ -1,0 +1,44 @@
+[
+  {
+    "id": "admin-1",
+    "name": "Admin",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "role": "ADMIN"
+  },
+  {
+    "id": "student-1",
+    "name": "Student One",
+    "email": "student1@example.com",
+    "password": "student123",
+    "role": "STUDENT"
+  },
+  {
+    "id": "student-2",
+    "name": "Student Two",
+    "email": "student2@example.com",
+    "password": "student123",
+    "role": "STUDENT"
+  },
+  {
+    "id": "student-3",
+    "name": "akash pathak",
+    "email": "akash@gmail.com",
+    "password": "akash123",
+    "role": "STUDENT"
+  },
+  {
+    "id": "student-4",
+    "name": "aman",
+    "email": "aman@gmail.com",
+    "password": "aman123",
+    "role": "STUDENT"
+  },
+  {
+    "id": "student-5",
+    "name": "saumya",
+    "email": "saumya@gmail.com",
+    "password": "saumya123",
+    "role": "STUDENT"
+  }
+]
